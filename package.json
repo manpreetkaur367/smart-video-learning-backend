@@ -1,0 +1,23 @@
+{
+  "name": "smart-video-learning-server",
+  "version": "0.1.0",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "axios": "^1.4.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^4.18.2",
+    "form-data": "^4.0.5",
+    "mongoose": "^7.3.1",
+    "openai": "^4.8.0",
+    "youtube-transcript": "^1.2.1",
+    "ytdl-core": "^4.11.1"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}

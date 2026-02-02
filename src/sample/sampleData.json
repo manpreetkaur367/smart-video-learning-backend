@@ -1,0 +1,28 @@
+{
+  "url": "https://www.youtube.com/watch?v=5MgBikgcWnY",
+  "title": "JavaScript Fundamentals",
+  "transcript": "This is a simulated transcript. It covers variables, functions, scopes, closures, and async patterns.",
+  "cleanedTranscript": "This is a simulated transcript. It covers variables, functions, scopes, closures, and async patterns.",
+  "summary": "<h1>JavaScript Fundamentals</h1><h2>Core Concepts</h2><p>This video introduces variables, functions, scope, closures, and asynchronous programming in JavaScript. It provides examples and recommended exercises.</p><h3>Practical Tips</h3><p>Prefer const/let over var. Understand lexical scope and closure patterns. Use async/await for readable asynchronous flows.</p>",
+  "keyPoints": [
+    "Variables and data types",
+    "Function declaration and expression",
+    "Lexical scope and closures",
+    "Event loop and asynchronous patterns",
+    "Best practices: const/let and immutability",
+    "Common pitfalls and debugging tips",
+    "Recommended exercises and projects"
+  ],
+  "quiz": [
+    {"question":"What keyword declares block-scoped variables?","choices":["var","let","function","const"],"answerIndex":1},
+    {"question":"Which concept allows a function to remember its lexical environment?","choices":["Scope","Closure","Hoisting","Callback"],"answerIndex":1},
+    {"question":"What does async/await simplify?","choices":["Synchronous loops","Asynchronous code","DOM manipulation","Styling"],"answerIndex":1},
+    {"question":"Which is preferred for constants?","choices":["var","let","const","function"],"answerIndex":2},
+    {"question":"Where are variables declared with var scoped to?","choices":["Block","Function","Global only","None"],"answerIndex":1},
+    {"question":"Which best describes the event loop?","choices":["A call stack","A concurrency model","An order of execution for async tasks","A CSS engine"],"answerIndex":2},
+    {"question":"What is hoisting?","choices":["Moving functions to top","Variable initialization to top","Compilation step","A bug"],"answerIndex":1},
+    {"question":"Which is true about closures?","choices":["They are always memory leaks","They provide private state","They are deprecated","They are only in ES6"],"answerIndex":1},
+    {"question":"Best way to handle async sequences?","choices":["Callbacks","Promises","async/await","setTimeout"],"answerIndex":2},
+    {"question":"What does '===' do?","choices":["Type coercion equality","Strict equality","Assignment","Comparison only"],"answerIndex":1}
+  ]
+}
